@@ -1,0 +1,21 @@
+name: baseline_patchcore
+purpose: "OK-only anomaly detection baseline."
+dataset:
+  manifest: data/manifests/customer_or_public_manifest.csv
+  train_label_status: ok
+model:
+  backend: anomalib
+  model: patchcore
+  backbone: wide_resnet50_2
+  coreset_sampling_ratio: 0.1
+roi:
+  threshold: 0.5
+  min_area: 8
+outputs:
+  run_dir: outputs/runs/baseline_patchcore
+metrics:
+  - image_auroc
+  - pixel_auroc
+  - aupro
+  - top_k_roi_recall
+

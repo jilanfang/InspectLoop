@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "normal-first-defect"
+version = "0.1.0"
+description = "Human-accelerated normal-first industrial defect inspection scaffold."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+anomaly = ["anomalib"]
+yolo = ["ultralytics"]
+vision = ["opencv-python", "pillow", "numpy"]
+analysis = ["fiftyone", "scikit-learn"]
+deploy = ["onnxruntime", "openvino"]
+all = [
+  "anomalib",
+  "ultralytics",
+  "opencv-python",
+  "pillow",
+  "numpy",
+  "fiftyone",
+  "scikit-learn",
+  "onnxruntime",
+  "openvino",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+

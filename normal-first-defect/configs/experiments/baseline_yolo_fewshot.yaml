@@ -1,0 +1,19 @@
+name: baseline_yolo_fewshot
+purpose: "Traditional few-shot YOLO baseline using 20-30 NG samples."
+dataset:
+  manifest: data/manifests/customer_or_public_manifest.csv
+  ng_training_limit: 30
+model:
+  backend: ultralytics
+  task: detect
+  model: yolo26n.pt
+  imgsz: 640
+  epochs: 50
+outputs:
+  run_dir: outputs/runs/baseline_yolo_fewshot
+metrics:
+  - map50
+  - map50_95
+  - recall
+  - false_positive_samples
+

@@ -1,0 +1,15 @@
+profile: cpu_light_gpu
+assumptions:
+  - "CPU or light single-GPU environment."
+  - "Prefer YOLO nano/small and compact PatchCore/EfficientAD settings."
+  - "Do not place large VLM/LLM in the real-time path."
+runtime:
+  yolo_export_default: onnx
+  cpu_runtime: onnxruntime
+  intel_runtime: openvino
+  gpu_runtime_optional: tensorrt
+limits:
+  default_imgsz: 640
+  default_tile_size: 640
+  default_tile_overlap: 96
+

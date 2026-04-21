@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local data and experiment artifacts
+normal-first-defect/data/raw/**
+normal-first-defect/data/interim/**
+normal-first-defect/data/processed/**
+normal-first-defect/outputs/**
+
+# Keep scaffold placeholders
+!normal-first-defect/data/raw/.gitkeep
+!normal-first-defect/data/interim/.gitkeep
+!normal-first-defect/data/processed/.gitkeep
+!normal-first-defect/data/manifests/.gitkeep
+!normal-first-defect/outputs/runs/.gitkeep
+!normal-first-defect/outputs/review_queues/.gitkeep
+!normal-first-defect/outputs/reports/.gitkeep
+
+# Model weights and exports
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.xml
+*.bin
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+

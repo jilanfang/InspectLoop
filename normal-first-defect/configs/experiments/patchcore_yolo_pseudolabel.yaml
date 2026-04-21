@@ -1,0 +1,22 @@
+name: patchcore_yolo_pseudolabel
+purpose: "PatchCore ROI pseudo-labels followed by YOLO training."
+stage_1:
+  model: patchcore
+  roi_threshold: 0.5
+  min_area: 8
+stage_2:
+  task: detect
+  model: yolo26n.pt
+  pseudo_label_source: data/interim/roi_candidates.jsonl
+  epochs: 50
+quality_gate:
+  require_manual_review: false
+  report_label_pollution_rate: true
+outputs:
+  run_dir: outputs/runs/patchcore_yolo_pseudolabel
+metrics:
+  - pseudo_label_count
+  - label_pollution_rate
+  - map50
+  - recall
+

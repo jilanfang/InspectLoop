@@ -1,0 +1,22 @@
+datasets:
+  mvtec_ad:
+    purpose: "OK-only anomaly baseline with pixel masks."
+    source: "https://www.mvtec.com/research-teaching/datasets/mvtec-ad"
+    license_note: "Research/non-commercial license; verify before any commercial use."
+    preparation: "Use Anomalib MVTecAD datamodule or official download."
+  mvtec_loco_ad:
+    purpose: "Structural and logical anomaly stress test."
+    source: "https://www.mvtec.com/company/research/datasets/mvtec-loco"
+    license_note: "Verify official license before use."
+    preparation: "Manual download; optional in v1."
+  kolektor_sdd2:
+    purpose: "Surface defect few-shot YOLO and hard-negative experiments."
+    source: "https://www.vicos.si/resources/kolektorsdd2/"
+    license_note: "Verify official license before use."
+    preparation: "Manual download; convert masks/labels to YOLO format."
+  visa:
+    purpose: "Cross-category anomaly and PCB/multi-instance experiments."
+    source: "https://github.com/amazon-science/spot-diff"
+    license_note: "Verify official license before use."
+    preparation: "Optional dataset in v1."
+

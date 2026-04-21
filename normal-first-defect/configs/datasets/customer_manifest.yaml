@@ -1,0 +1,23 @@
+name: customer_manifest
+type: manifest
+required_fields:
+  - image_id
+  - path
+  - label_status
+  - product
+  - line
+  - station
+  - batch
+  - capture_time
+  - source
+  - review_status
+label_status_values:
+  - ok
+  - ng
+  - unknown
+  - uncertain
+default_split:
+  ok_train: 0.70
+  ok_val: 0.15
+  ok_test: 0.15
+

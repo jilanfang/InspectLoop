@@ -1,0 +1,23 @@
+name: human_accelerated_roi_review
+purpose: "Main proposal: anomaly + YOLO candidate fusion for human review acceleration."
+candidate_sources:
+  - patchcore
+  - efficientad
+  - yolo_low_threshold
+ranking:
+  weights:
+    anomaly_score: 1.0
+    yolo_confidence: 1.0
+    novelty_score: 1.0
+    location_risk: 0.5
+    known_fp_similarity: -1.0
+review:
+  top_k: 20
+  output: outputs/review_queues/human_accelerated_roi_review.jsonl
+metrics:
+  - true_ng_recall_at_top_k
+  - ng_found_per_100_reviewed_roi
+  - human_time_per_image_seconds
+  - false_positive_cluster_count
+  - label_pollution_rate
+
