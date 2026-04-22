@@ -17,6 +17,7 @@
 - `key-paper-review-and-breakthroughs.md`：关键论文细读综述，拆出和我们方案的差异、空白点和非调参突破方向。
 - `industrial-implementation-blueprint.md`：工业现场实施蓝图，覆盖治具、相机、镜头、光源、边缘计算、软件服务、PLC/MES、运维和验收。
 - `human-accelerated-inspection-strategy.md`：针对 NG 只有 20-30 张、机器目标是加速人工检出的更现实路线，强调 ROI 候选、YOLO 辅助、hard negative、案例记忆和主动复核。
+- `local-hardware-and-deployment-plan.md`：本地硬件与客户部署方案，记录 MacBook Air、XPS、E5 台式机、显卡选择和客户侧机器分档，当前只保存不实施。
 
 ## 推荐使用方式
 
@@ -29,6 +30,7 @@
 7. 用 `key-paper-review-and-breakthroughs.md` 提炼论文差异、研究空白和可拓展突破点。
 8. 用 `industrial-implementation-blueprint.md` 指导真实客户现场的软硬件落地、成像验证、上线和验收。
 9. 用 `human-accelerated-inspection-strategy.md` 处理客户 NG 样本极少、需要先提升人工检出效率的场景。
+10. 用 `local-hardware-and-deployment-plan.md` 评估本地硬件采购、E5 是否加显卡，以及客户是否需要高性能机器。
 
 ## 方案一句话
 

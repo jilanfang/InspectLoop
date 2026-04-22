@@ -13,6 +13,7 @@
 - Added a detailed key-paper review and breakthrough analysis covering the closest PatchCore-pseudo-label-YOLO work, anomaly-to-classification, MVTec AD 2, ISP-AD, and active learning papers.
 - Added an industrial implementation blueprint covering on-site survey, mechanical fixture, camera/lens/lighting, edge compute, software services, data loop, PLC/MES integration, deployment, operations, and acceptance metrics.
 - Added a human-accelerated inspection strategy for the realistic case where OK samples are available, NG samples are only 20-30, and the machine's first role is to speed up human inspection rather than fully automate final judgment.
+- Saved a local hardware and customer deployment plan covering MacBook Air, XPS 15 9560, E5-2696v4 desktop, GPU choices, and customer-side machine tiers. Marked as saved only, not implemented.
 - Implemented `normal-first-defect/` as a runnable Python scaffold with configs, scripts, core modules, tests, notebooks, and docs.
 - Followed a red-green cycle for the core package: initial tests failed because `nfdi` did not exist, then implementation made the suite pass.
 - Verified a CLI smoke path using temporary data: manifest preparation, heatmap-to-ROI generation, candidate scoring, review queue generation, metrics evaluation, and static HTML review rendering.
